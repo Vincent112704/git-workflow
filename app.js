@@ -1,0 +1,5 @@
+const todos = [];
+
+function addTask(task) {
+  todos.push({ id: todos.length + 1, task, done: false });
+}
